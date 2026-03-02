@@ -24,7 +24,7 @@ When multiple contacts share common information, they are merged under a single 
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/steeve-techy/bitespeed-backend.git
 cd bitespeed-backend
 ```
 
